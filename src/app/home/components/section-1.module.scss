@@ -1,0 +1,62 @@
+@import "../../variables.module.scss";
+@import "./common/components.module.scss";
+
+.section-1 {
+  background-color: $dark-brown;
+}
+
+.layer-1 {
+  width: 100%;
+  height: 100%;
+  display: flex;
+
+  .left-column {
+    width: 30%;
+    height: 100%;
+  }
+
+  .right-column {
+    width: fit-content;
+    height: fit-content;
+  }
+
+  .hero-image {
+    width: auto;
+    height: 700px;
+    float: right;
+  }
+}
+
+.layer-2 {
+  padding-top: $container-step;
+  padding-bottom: $container-step;
+
+  @include container;
+}
+
+.text-content {
+  background-color: $dark-brown;
+  max-width: 40%;
+  padding: 48px;
+}
+
+.title {
+  color: $light-beige;
+  font-size: 2rem;
+}
+
+.subtitle {
+  color: $light-beige;
+}
+
+.reviews {
+}
+
+.reviews__text {
+  color: $light-beige;
+}
+
+.reviews__trustpilot-logo {
+  width: 100px;
+  height: auto;
+}

@@ -1,0 +1,29 @@
+@import "../../variables.module.scss";
+@import "./common/components.module.scss";
+
+.menu {
+  @include container;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  width: 202px;
+  height: auto;
+}
+
+.cta-buttons {
+  display: flex;
+  height: fit-content;
+}
+
+.menu-items-list {
+  display: flex;
+}
+
+.menu-item {
+  padding: 20px;
+  text-decoration: none;
+}

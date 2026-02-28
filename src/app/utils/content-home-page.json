@@ -1,0 +1,311 @@
+{
+  "menu": {
+    "items": [
+      { "text": "Home", "url": "/" },
+      { "text": "Plumbing", "url": "/plumbing" },
+      { "text": "Drainage", "url": "/drainage" },
+      { "text": "Bathrooms", "url": "/bathrooms" },
+      { "text": "Commercial", "url": "/commercial" }
+    ],
+    "cta": {
+      "ctaPhoneNumber": "020 8123 1234",
+      "ctaBooking": "Request Booking"
+    }
+  },
+  "section-1": {
+    "title": "Precision Plumbing Solutions for Every Leak and Clog",
+    "subtitle": "We have been offering plumbing as our core service in London, and our local registered and trusted professional plumbers.",
+    "ctaBooking": "Request Booking",
+    "trustpilotText": "reviews on"
+  },
+  "section-2": {
+    "title": "London plumbers",
+    "subtitle": "We have a team of certified plumbers ready to help. If you run into a plumbing issue any time of the day or night, give us a call and our 24/7 qualified engineers can help.",
+    "limitedOffersLabel": "Limited Time Offers",
+    "offer-1": {
+      "title": "Do you know the scale of the damage hard water causes?",
+      "description": "Protect your appliances from limescale by installing a water conditioner from as little as £360"
+    },
+    "offerCta": "Claim This Offer"
+  },
+  "section-3": {
+    "title": "Services that we offer",
+    "subtitle": "Our fully qualified plumbers operate throughout London, attending plumbing emergencies, conducting plumbing repairs, and installing bathrooms and appliances.",
+    "service-1": {
+      "title": "Emergency Plumbing",
+      "description": "No matter the nature of the plumbing problem, call us for a local emergency plumber. With availability 24/7 and no call out fee, our plumbers will soon get things under control.",
+      "cta": "Request Booking"
+    },
+    "service-2": {
+      "title": "Plumbing installations",
+      "description": "If you have a toilet, radiator, or any appliance to install, give our professional and certified local plumbers a call and they can help with over 40 years of experience.",
+      "cta": "Request Booking"
+    },
+    "service-3": {
+      "title": "Plumbing repairs",
+      "description": "With repairs, the problem generally needs urgent attention. We can dispatch a certified plumber to you to assess the problem, provide a quote, and repair the issue.",
+      "cta": "Request Booking"
+    }
+  },
+  "section-4": {
+    "label": "book a local plumber",
+    "title": "Book a plumber to installing bathrooms appliances.",
+    "subtitle": "Our fully qualified plumbers operate throughout London, attending plumbing emergencies, conducting plumbing repairs, and installing bathrooms and appliances.",
+    "cta": "Book a Local Plumber"
+  },
+  "section-5": {
+    "title": "Why choose us?",
+    "subtitle": "We are a proud local employer, supporting our neighboring communities and boroughs, so next time you search for a ‘local plumber near me’ and you choose us.",
+    "feature-1": {
+      "title": "Emergency Availability",
+      "description": "No matter the nature of the plumbing problem, call us for a local emergency plumber. With availability 24/7 and no call out fee, our plumbers will soon get things under control."
+    },
+    "feature-2": {
+      "title": "Estimatess",
+      "description": "We provide fully detailed estimates including a breakdown of cost and schedule prior to completing any plumbing services, which are valid for 30 days."
+    },
+    "feature-3": {
+      "title": "Workmanship",
+      "description": "For your peace of mind, we guarantee most of our plumbing jobs against faulty workmanship for 12 months. Terms and conditions apply."
+    },
+    "feature-4": {
+      "title": "Material Guarantees",
+      "description": "Materials and parts supplied by us will be covered by a manufacturers guarantee or warranty.",
+      "cta": "Book a Professional Plumber"
+    }
+  },
+  "section-6": {
+    "title": "Our 40 year tried and trusted process",
+    "feature-1": {
+      "title": "Contact us 24/7",
+      "description": "Our London call centre is available 24/7 and our friendly team can advise and help you day or night."
+    },
+    "feature-2": {
+      "title": "1 hour",
+      "description": "We aim to respond to emergency call-outs within an hour, subject to availability."
+    },
+    "feature-3": {
+      "title": "Issue, sorted",
+      "description": "Our engineers and property maintenance team will arrive on site to resolve the issues."
+    },
+    "feature-4": {
+      "title": "Problem, solved",
+      "description": "We cover every part of property maintenance and leave your home clean and tidy."
+    }
+  },
+  "section-7": {
+    "title": "What our clients say",
+    "subtitle": "We are proud to support our clients across London with first class property maintenance services.",
+
+    "reviewedBy": "Reviewed by",
+
+    "trustPilot": {
+      "excellent": "Excellent",
+      "reviewsOn": "reviews on"
+    },
+
+    "testimonials": {
+      "testimonial-1": {
+        "title": "Excellent service",
+        "description": "Excellent service. At the house with 30min and fixed the plumbing issue very quickly. Made sure everything is in order cleaned up and asked if I wanted anything else. Very polite and knew his stuff. no waiting time. strongly recommend",
+        "reviewer": "Conor Brass"
+      },
+      "testimonial-2": {
+        "title": "Excellent service",
+        "description": "Excellent service. At the house with 30min and fixed the plumbing issue very quickly. Made sure everything is in order cleaned up and asked if I wanted anything else. Very polite and knew his stuff. no waiting time. strongly recommend",
+        "reviewer": "Conor Brass"
+      },
+      "testimonial-3": {
+        "title": "Excellent service",
+        "description": "Excellent service. At the house with 30min and fixed the plumbing issue very quickly. Made sure everything is in order cleaned up and asked if I wanted anything else. Very polite and knew his stuff. no waiting time. strongly recommend",
+        "reviewer": "Conor Brass"
+      },
+      "testimonial-4": {
+        "title": "Excellent service",
+        "description": "Excellent service. At the house with 30min and fixed the plumbing issue very quickly. Made sure everything is in order cleaned up and asked if I wanted anything else. Very polite and knew his stuff. no waiting time. strongly recommend",
+        "reviewer": "Conor Brass"
+      }
+    }
+  },
+
+  "section-8": {
+    "title": "Hourly rates to hire a plumber",
+    "subtitle": "Being transparent with our customers is part of what has made Plumbing Pros the company it is today.",
+    "feature-1": {
+      "description": "Our local plumbers are available Monday-Friday between 8am and 5pm for estimations, but if necessary, appointments can be arranged outside of these hours, and in urgent plumbing emergencies, even more promptly with plumbing repairs starting immediately."
+    },
+    "feature-2": {
+      "description": "A site visit enables our plumbing engineers to scope the works, providing you with a detailed breakdown of the costs and schedule. Plumbing and heating estimates are generally non-chargeable, but some may incur a charge depending on the nature of the work, time and location of your appointment."
+    },
+    "feature-3": {
+      "description": "Written plumbing and heating estimates are valid for 30 days, hard copies can be posted on request. Should you proceed with the work, any charge made for your estimate will be deducted from the final invoice."
+    },
+    "cta": "Book a Plumber"
+  },
+  "section-9": {
+    "title": "Our plumbers provide domestic and commercial services",
+    "subtitle": "As you’d expect from a professional plumbing brand as well established as Plumbing Pros, we deliver services to resolve any plumbing and heating problem.",
+    "services": {
+      "group-1": [
+        "Airlocks",
+        "Ball Valves",
+        "Bathroom Refurbishment",
+        "Bidets",
+        "Blocked Toilets, Sinks, Pipes & Drains",
+        "Burst Pipes",
+        "Floods",
+        "Gutters & Downpipes",
+        "Hot Cylinder Installations",
+        "Hot Water Problems"
+      ],
+      "group-2": [
+        "Immersion Heaters",
+        "Kitchen Refurbishment",
+        "Leaks",
+        "Overflows",
+        "Pipework Replacement",
+        "Plumbing Installations",
+        "Pumps",
+        "Radiator & Valves",
+        "Repairs",
+        "Saniflo Installs"
+      ],
+      "group-3": [
+        "Stopcocks",
+        "Tap Repairs & Installations",
+        "Thermostat Problems",
+        "Toilet Repairs & Installs",
+        "Unvented & Vented Cylinders",
+        "Waste Disposals",
+        "Water Heater Repairs & Installs",
+        "Water Tank Installs",
+        "Wet Room Refurbishment"
+      ]
+    }
+  },
+  "section-10": {
+    "title": "Frequently asked questions",
+    "questions": {
+      "question-1": {
+        "q": "Do plumbers deal with heating?",
+        "a": "Some of our local plumbers are also gas registered and experienced working on heating systems, bathrooms and kitchens."
+      },
+      "question-2": {
+        "q": "Do plumbers deal with heating?",
+        "a": "In a plumbing emergency, first turn off the main water supply to prevent further damage. Then, contact a professional plumber immediately for assistance. If the situation involves electrical components or poses a safety risk, consider turning off the electricity as well."
+      },
+      "question-3": {
+        "q": "How quickly can your company send out an engineer?",
+        "a": "Response times can vary depending on your location and the time of day. However, many plumbing services aim to respond to emergencies within an hour. It's best to check with your chosen plumber for their specific response times."
+      },
+      "question-4": {
+        "q": "What qualifications should a plumber have?",
+        "a": "A qualified plumber should have completed an apprenticeship or vocational training in plumbing. They should also hold relevant certifications, such as NVQs or City & Guilds qualifications, and be registered with a professional body like the Chartered Institute of Plumbing and Heating Engineering (CIPHE). Additionally, if they work with gas appliances, they should be Gas Safe registered."
+      }
+    }
+  },
+  "section-11": {
+    "title": "Get In Touch",
+    "subtitle": "Contact us now to enquire our plumbing services, whether you have a commercial project that requires support, or a domestic plumbing task that needs the attention of a trusted professional.",
+    "cta": "Book a Professional Plumber"
+  },
+  "footer": {
+    "address": "1 Sail Street, London, SE11 6NQ",
+    "email": "enquiries@PlumbingPros.com",
+    "phone": "020 8123 1234",
+    "links": {
+      "services": {
+        "title": "Our Services",
+        "items": [
+          {
+            "text": "Plumbing",
+            "url": "/plumbing"
+          },
+          {
+            "text": "Drainage",
+            "url": "/drainage"
+          },
+          {
+            "text": "Bathrooms",
+            "url": "/bathrooms"
+          },
+          {
+            "text": "Commercial",
+            "url": "/commercial"
+          }
+        ]
+      },
+      "usefulLinks": {
+        "title": "Useful Links",
+        "items": [
+          {
+            "text": "Contact Us",
+            "url": "/contact"
+          },
+          {
+            "text": "Latest Updates",
+            "url": "/updates"
+          },
+          {
+            "text": "About Us",
+            "url": "/about"
+          },
+          {
+            "text": "Careers",
+            "url": "/careers"
+          },
+          {
+            "text": "Our Rates",
+            "url": "/rates"
+          }
+        ]
+      },
+      "others": {
+        "title": "Others",
+        "items": [
+          {
+            "text": "Customer Service",
+            "url": "/customer-service"
+          },
+          {
+            "text": "Our Locations",
+            "url": "/locations"
+          },
+          {
+            "text": "Company Policies",
+            "url": "/policies"
+          },
+          {
+            "text": "Site Map",
+            "url": "/sitemap"
+          }
+        ]
+      },
+      "socials": {
+        "title": "Socials",
+        "items": [
+          {
+            "text": "Facebook",
+            "url": "https://www.facebook.com/PlumbingPros"
+          },
+          {
+            "text": "Instagram",
+            "url": "https://www.instagram.com/PlumbingPros"
+          },
+          {
+            "text": "Twitter/X",
+            "url": "https://www.twitter.com/PlumbingPros"
+          },
+          {
+            "text": "LinkedIn",
+            "url": "https://www.linkedin.com/company/PlumbingPros"
+          }
+        ]
+      }
+    },
+    "copyRight": {
+      "trademark": "© Plumbing Pros. All Rights Reserved",
+      "websiteBy": "Website by IH Adventure And Creative"
+    }
+  }
+}

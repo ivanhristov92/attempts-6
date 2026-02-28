@@ -1,0 +1,21 @@
+@import "./variables.module.scss";
+
+@font-face {
+  font-family: "IvyOraText-Bold";
+  src: url("/fonts/IvyOraText-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IvyOraText-Light";
+  src: url("/fonts/IvyOraText-Light.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IvyOraText-ThinItalic";
+  src: url("/fonts/IvyOraText-ThinItalic.woff2") format("woff2");
+}
+
+* {
+  font-family: "IvyOraText-Regular", sans-serif;
+  color: $dark-brown;
+}

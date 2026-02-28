@@ -1,0 +1,72 @@
+// Contents:
+// button__icon
+// button
+
+// button-filled
+// button-outlined
+// button-text
+
+// Base button styles
+
+@mixin button__icon {
+  height: 24px; // em or rem for sizes
+  width: 24px; // em or rem for sizes
+}
+
+@mixin button {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 100px;
+  padding: 12px 24px; // em for sizes
+
+  .button-label {
+    white-space: nowrap;
+  }
+
+  .button__icon {
+    @include button__icon;
+  }
+
+  .button__icon--left {
+    @include button__icon;
+    margin-right: 10px; // em for sizes
+  }
+
+  .button__icon--right {
+    @include button__icon;
+    margin-left: 10px; // em for sizes
+  }
+}
+
+// Button variants
+@mixin button--filled {
+  @include button;
+  background-color: $beige;
+}
+
+// util class
+.button--filled {
+  @include button--filled;
+}
+
+@mixin button--outlined {
+  @include button;
+  background: none;
+}
+
+// util class
+.button--outlined {
+  @include button--outlined;
+}
+
+@mixin button--text {
+  @include button;
+  background: none;
+  border: none;
+  white-space: nowrap;
+}
+
+// util class
+.button--text {
+  @include button--text;
+}

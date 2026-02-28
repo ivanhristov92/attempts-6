@@ -1,0 +1,6 @@
+$container-step: 132px;
+
+@mixin container {
+  padding-left: $container-step;
+  padding-right: $container-step;
+}
